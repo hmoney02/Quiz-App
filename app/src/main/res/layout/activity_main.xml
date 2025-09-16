@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/questionEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Enter The Question Here"
+        android:inputType="textCapSentences" />
+    <EditText
+        android:id="@+id/correctAnswerEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Enter The Answer Here"
+        android:inputType="textCapSentences" />
+    <EditText
+        android:id="@+id/wrongAnswer1EditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Enter Wrong Answer Option Here"
+        android:inputType="textCapSentences" />
+    <ImageView
+        android:id="@+id/bntPlus"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginVertical="460dp"
+        android:src="@mipmap/plus1_foreground"/>
+
+
+<ImageView
+    android:id="btnCroix"
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:layout_weight="1"
+    android:layout_marginHorizontal="460dp"
+    android:src=""/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
